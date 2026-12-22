@@ -1,0 +1,4 @@
+# 旧サーバー（Apache・FTP）用のファイルは配信しない
+.htaccess
+.DS_Store
+.ftp-deploy-sync-state.json

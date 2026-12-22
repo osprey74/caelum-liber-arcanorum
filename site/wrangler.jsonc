@@ -1,0 +1,8 @@
+// arcanorum.osprey74.com の紹介サイトを Cloudflare Workers の静的アセットとして配信する（Astro のビルド結果 dist/）。
+// GitHub Actions（.github/workflows/site.yml）が main への push でビルドして deploy する。
+{
+  "name": "arcanorum-site",
+  "compatibility_date": "2026-12-21",
+  "assets": { "directory": "./dist" },
+  "routes": [{ "pattern": "arcanorum.osprey74.com", "custom_domain": true }]
+}
